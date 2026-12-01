@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f3f9">
+    <meta name="description" content="A calm, personal space to plan your goals and make steady progress.">
+    <title>Personal AI — make room for what matters</title>
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/theme.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <a class="brand" href="#" data-view="overview" aria-label="Personal AI home">
+          <span class="brand-mark"><span></span><span></span><span></span></span>
+          <span class="brand-copy"><strong>stillwell</strong><small>YOUR PERSONAL SPACE</small></span>
+        </a>
+        <div class="nav-label">WORKSPACE</div>
+        <nav class="main-nav" aria-label="Main navigation">
+          <button class="nav-item active" data-view="overview"><span class="nav-icon">⌂</span>Overview</button>
+          <button class="nav-item" data-view="today"><span class="nav-icon">◷</span>My day</button>
+          <button class="nav-item" data-view="goals"><span class="nav-icon">◎</span>Goals</button>
+          <button class="nav-item" data-view="planning"><span class="nav-icon">▦</span>Plan</button>
+          <button class="nav-item" data-view="memories"><span class="nav-icon">▤</span>Memories</button>
+          <button class="nav-item" data-view="assistant"><span class="nav-icon">✳</span>Assistant</button>
+          <button class="nav-item" data-view="analytics"><span class="nav-icon">↗</span>Insights</button>
+        </nav>
+        <div class="sidebar-bottom">
+          <div class="local-card"><span class="online-dot"></span><span><strong>Private by design</strong><small>Your data stays on this device</small></span></div>
+          <div class="profile"><div class="avatar">Y</div><div><strong>Your workspace</strong><small>Personal account</small></div><span class="profile-more">···</span></div>
+        </div>
+      </aside>
+      <main class="main-area">
+        <header class="topbar">
+          <button class="mobile-menu" id="menu-toggle" aria-label="Open navigation" aria-controls="sidebar" aria-expanded="false">☰</button>
+          <div class="breadcrumb"><span>Workspace</span><i>/</i><strong id="page-name">Overview</strong></div>
+          <div class="topbar-right">
+            <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
+              <span id="theme-icon" aria-hidden="true">☾</span>
+            </button>
+            <span class="today-label" id="today-label"></span><span class="topbar-divider"></span><span class="top-avatar" aria-label="Your profile">Y</span>
+          </div>
+        </header>
+        <div class="page-content" id="page-content"><div class="loading"><span></span>Getting your space ready…</div></div>
+      </main>
+    </div>
+    <button class="nav-backdrop" id="nav-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="/app.js" defer></script>
+  </body>
+</html>
